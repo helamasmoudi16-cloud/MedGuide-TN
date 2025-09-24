@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MedGuide TN — Médicaments Tunisie</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- ...existing code... -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<!-- ...existing code... -->
+</head>
+<body>
+ <!-- Bannière d'accueil colorée -->
+<!-- ...existing code... -->
+<section class="hero-banner animated">
+  <div class="hero-bg-svg">
+    <svg viewBox="0 0 900 300" width="100%" height="100%" preserveAspectRatio="none">
+      <defs>
+        <radialGradient id="grad1" cx="70%" cy="40%" r="80%" fx="70%" fy="40%">
+          <stop offset="0%" stop-color="#fc5c7d" stop-opacity="0.18"/>
+          <stop offset="100%" stop-color="#6a82fb" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+      <ellipse cx="700" cy="80" rx="220" ry="90" fill="url(#grad1)">
+        <animate attributeName="cx" values="700;500;700" dur="8s" repeatCount="indefinite"/>
+      </ellipse>
+      <ellipse cx="200" cy="220" rx="180" ry="60" fill="#6a82fb22">
+        <animate attributeName="cy" values="220;120;220" dur="10s" repeatCount="indefinite"/>
+      </ellipse>
+    </svg>
+    <div class="bubble bubble1"></div>
+    <div class="bubble bubble2"></div>
+    <div class="bubble bubble3"></div>
+  </div>
+  <div class="hero-content">
+    <div class="hero-text">
+      <h1>
+        <span class="emoji">💊</span>
+        <span class="brand-gradient">MedGuide TN</span>
+        <span class="emoji">🚀</span>
+      </h1>
+      <p>
+        <span class="emoji">🌈</span>
+        Le guide digital <b>nouvelle génération</b> pour vos médicaments en Tunisie.<br>
+        <span class="emoji">🤝</span>
+        Simple, rapide, <span style="color:#fc5c7d;font-weight:600;">humain</span> et <span style="color:#6a82fb;font-weight:600;">innovant</span>.
+      </p>
+      <a href="#cardsArea" class="cta-btn animated-bounce">
+        <i class="fa-solid fa-magnifying-glass"></i> Explorer les médicaments
+      </a>
+    </div>
+    <div class="hero-img-wrap">
+      <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=400&q=80" alt="Santé" class="hero-img animated-fadein" />
+      <div class="img-glow"></div>
+    </div>
+  </div>
+</section>
+<!-- ...existing code... -->
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <h2>MedGuide TN</h2>
+        <p class="byline">Élaboré par Masmoudi Hela</p>
+      </div>
+      <div class="search-mobile">
+        <input id="searchBar" type="search" placeholder="Rechercher médicament, spécialité, catégorie..." />
+      </div>
+      <div class="filters">
+        <h3>Filtres</h3>
+        <div class="filter-group">
+          <label>Catégorie</label>
+          <select id="categoryFilter"><option value="all">Toutes</option></select>
+        </div>
+        <div class="filter-group">
+          <label>Forme</label>
+          <select id="formFilter"><option value="all">Toutes</option></select>
+        </div>
+        <div class="filter-group">
+          <label>Spécialité tunisienne</label>
+          <select id="brandFilter"><option value="all">Toutes</option></select>
+        </div>
+        <div class="filter-group">
+          <label>Adapté gériatrie</label>
+          <select id="geriFilter">
+            <option value="all">Tous</option>
+            <option value="ok">Adapté / OK</option>
+            <option value="prudence">Prudence</option>
+            <option value="avoid">Éviter / Avis</option>
+          </select>
+        </div>
+        <div class="filter-actions"><button id="clearFilters">Réinitialiser</button></div>
+      </div>
+      <div class="sidebar-extra">
+        <h4>Outils</h4>
+        <button id="openCalc" class="small-btn">Calculateur dose (ex.)</button>
+        <button id="exportCSV" class="small-btn">Exporter CSV</button>
+      </div>
+      <div class="footer-note">
+        <small>Les conseils sont indicatifs. Vérifier la notice et le pharmacien.</small>
+      </div>
+    </aside>
+    <main class="content">
+      <header class="topbar">
+        <div class="actions">
+          <div class="view-toggle">
+            <button data-view="grid" class="view-btn active">Grille</button>
+            <button data-view="list" class="view-btn">Liste</button>
+          </div>
+        </div>
+        <div class="search-wrap"><input id="searchBarDesktop" type="search" placeholder="Rechercher par nom, spécialité ou aliment..." /></div>
+      </header>
+      <section id="cardsArea" class="cards-area"></section>
+      <section id="detailModal" class="modal hidden" aria-hidden="true">
+        <div class="modal-content">
+          <button id="closeModal" class="close-btn">✕</button>
+          <div id="modalBody"></div>
+        </div>
+      </section>
+      <section id="calcModal" class="modal hidden" aria-hidden="true">
+        <div class="modal-content">
+          <button id="closeCalc" class="close-btn">✕</button>
+          <div id="calcBody">
+            <h2>Calculateur de dose (exemples)</h2>
+            <p>Exemples : Paracétamol 15 mg/kg (enfant) ou dose adulte 500–1000 mg.</p>
+            <div class="calc-row"><label>Poids (kg)</label><input id="weightInput" type="number" min="1" /></div>
+            <div class="calc-row">
+              <label>Médicament</label>
+              <select id="calcDrug">
+                <option value="paracetamol">Paracétamol (15 mg/kg)</option>
+                <option value="ibuprofen">Ibuprofène (10 mg/kg)</option>
+              </select>
+            </div>
+            <div style="margin-top:8px"><button id="calcBtn" class="btn">Calculer</button></div>
+            <div id="calcResult" style="margin-top:12px;color:#0b6fb7"></div>
+            <div style="margin-top:8px;font-size:13px;color:#666">Avertissement : résultats indicatifs. Toujours confirmer avec un prescripteur.</div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

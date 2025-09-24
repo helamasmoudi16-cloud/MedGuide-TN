@@ -1,0 +1,1502 @@
+[
+  {
+    "id": 1,
+    "generic": "Medicament 1",
+    "specialties": [
+      "Specialite1"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 2,
+    "generic": "Medicament 2",
+    "specialties": [
+      "Specialite2"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 3,
+    "generic": "Medicament 3",
+    "specialties": [
+      "Specialite3"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 4,
+    "generic": "Medicament 4",
+    "specialties": [
+      "Specialite4"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 5,
+    "generic": "Medicament 5",
+    "specialties": [
+      "Specialite5"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 6,
+    "generic": "Medicament 6",
+    "specialties": [
+      "Specialite6"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 7,
+    "generic": "Medicament 7",
+    "specialties": [
+      "Specialite7"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 8,
+    "generic": "Medicament 8",
+    "specialties": [
+      "Specialite8"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 9,
+    "generic": "Medicament 9",
+    "specialties": [
+      "Specialite9"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 10,
+    "generic": "Medicament 10",
+    "specialties": [
+      "Specialite10"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 11,
+    "generic": "Medicament 11",
+    "specialties": [
+      "Specialite11"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 12,
+    "generic": "Medicament 12",
+    "specialties": [
+      "Specialite12"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 13,
+    "generic": "Medicament 13",
+    "specialties": [
+      "Specialite13"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 14,
+    "generic": "Medicament 14",
+    "specialties": [
+      "Specialite14"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 15,
+    "generic": "Medicament 15",
+    "specialties": [
+      "Specialite15"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 16,
+    "generic": "Medicament 16",
+    "specialties": [
+      "Specialite16"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 17,
+    "generic": "Medicament 17",
+    "specialties": [
+      "Specialite17"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 18,
+    "generic": "Medicament 18",
+    "specialties": [
+      "Specialite18"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 19,
+    "generic": "Medicament 19",
+    "specialties": [
+      "Specialite19"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 20,
+    "generic": "Medicament 20",
+    "specialties": [
+      "Specialite20"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 21,
+    "generic": "Medicament 21",
+    "specialties": [
+      "Specialite21"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 22,
+    "generic": "Medicament 22",
+    "specialties": [
+      "Specialite22"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 23,
+    "generic": "Medicament 23",
+    "specialties": [
+      "Specialite23"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 24,
+    "generic": "Medicament 24",
+    "specialties": [
+      "Specialite24"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 25,
+    "generic": "Medicament 25",
+    "specialties": [
+      "Specialite25"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 26,
+    "generic": "Medicament 26",
+    "specialties": [
+      "Specialite26"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 27,
+    "generic": "Medicament 27",
+    "specialties": [
+      "Specialite27"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 28,
+    "generic": "Medicament 28",
+    "specialties": [
+      "Specialite28"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 29,
+    "generic": "Medicament 29",
+    "specialties": [
+      "Specialite29"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 30,
+    "generic": "Medicament 30",
+    "specialties": [
+      "Specialite30"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 31,
+    "generic": "Medicament 31",
+    "specialties": [
+      "Specialite31"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 32,
+    "generic": "Medicament 32",
+    "specialties": [
+      "Specialite32"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 33,
+    "generic": "Medicament 33",
+    "specialties": [
+      "Specialite33"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 34,
+    "generic": "Medicament 34",
+    "specialties": [
+      "Specialite34"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 35,
+    "generic": "Medicament 35",
+    "specialties": [
+      "Specialite35"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 36,
+    "generic": "Medicament 36",
+    "specialties": [
+      "Specialite36"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 37,
+    "generic": "Medicament 37",
+    "specialties": [
+      "Specialite37"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 38,
+    "generic": "Medicament 38",
+    "specialties": [
+      "Specialite38"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 39,
+    "generic": "Medicament 39",
+    "specialties": [
+      "Specialite39"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 40,
+    "generic": "Medicament 40",
+    "specialties": [
+      "Specialite40"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 41,
+    "generic": "Medicament 41",
+    "specialties": [
+      "Specialite41"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 42,
+    "generic": "Medicament 42",
+    "specialties": [
+      "Specialite42"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 43,
+    "generic": "Medicament 43",
+    "specialties": [
+      "Specialite43"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 44,
+    "generic": "Medicament 44",
+    "specialties": [
+      "Specialite44"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 45,
+    "generic": "Medicament 45",
+    "specialties": [
+      "Specialite45"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 46,
+    "generic": "Medicament 46",
+    "specialties": [
+      "Specialite46"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 47,
+    "generic": "Medicament 47",
+    "specialties": [
+      "Specialite47"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 48,
+    "generic": "Medicament 48",
+    "specialties": [
+      "Specialite48"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 49,
+    "generic": "Medicament 49",
+    "specialties": [
+      "Specialite49"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 50,
+    "generic": "Medicament 50",
+    "specialties": [
+      "Specialite50"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 51,
+    "generic": "Medicament 51",
+    "specialties": [
+      "Specialite51"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 52,
+    "generic": "Medicament 52",
+    "specialties": [
+      "Specialite52"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 53,
+    "generic": "Medicament 53",
+    "specialties": [
+      "Specialite53"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 54,
+    "generic": "Medicament 54",
+    "specialties": [
+      "Specialite54"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 55,
+    "generic": "Medicament 55",
+    "specialties": [
+      "Specialite55"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 56,
+    "generic": "Medicament 56",
+    "specialties": [
+      "Specialite56"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 57,
+    "generic": "Medicament 57",
+    "specialties": [
+      "Specialite57"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 58,
+    "generic": "Medicament 58",
+    "specialties": [
+      "Specialite58"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 59,
+    "generic": "Medicament 59",
+    "specialties": [
+      "Specialite59"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 60,
+    "generic": "Medicament 60",
+    "specialties": [
+      "Specialite60"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 61,
+    "generic": "Medicament 61",
+    "specialties": [
+      "Specialite61"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 62,
+    "generic": "Medicament 62",
+    "specialties": [
+      "Specialite62"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 63,
+    "generic": "Medicament 63",
+    "specialties": [
+      "Specialite63"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 64,
+    "generic": "Medicament 64",
+    "specialties": [
+      "Specialite64"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 65,
+    "generic": "Medicament 65",
+    "specialties": [
+      "Specialite65"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 66,
+    "generic": "Medicament 66",
+    "specialties": [
+      "Specialite66"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 67,
+    "generic": "Medicament 67",
+    "specialties": [
+      "Specialite67"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 68,
+    "generic": "Medicament 68",
+    "specialties": [
+      "Specialite68"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 69,
+    "generic": "Medicament 69",
+    "specialties": [
+      "Specialite69"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 70,
+    "generic": "Medicament 70",
+    "specialties": [
+      "Specialite70"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 71,
+    "generic": "Medicament 71",
+    "specialties": [
+      "Specialite71"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 72,
+    "generic": "Medicament 72",
+    "specialties": [
+      "Specialite72"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 73,
+    "generic": "Medicament 73",
+    "specialties": [
+      "Specialite73"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 74,
+    "generic": "Medicament 74",
+    "specialties": [
+      "Specialite74"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 75,
+    "generic": "Medicament 75",
+    "specialties": [
+      "Specialite75"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 76,
+    "generic": "Medicament 76",
+    "specialties": [
+      "Specialite76"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 77,
+    "generic": "Medicament 77",
+    "specialties": [
+      "Specialite77"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 78,
+    "generic": "Medicament 78",
+    "specialties": [
+      "Specialite78"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 79,
+    "generic": "Medicament 79",
+    "specialties": [
+      "Specialite79"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 80,
+    "generic": "Medicament 80",
+    "specialties": [
+      "Specialite80"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 81,
+    "generic": "Medicament 81",
+    "specialties": [
+      "Specialite81"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 82,
+    "generic": "Medicament 82",
+    "specialties": [
+      "Specialite82"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 83,
+    "generic": "Medicament 83",
+    "specialties": [
+      "Specialite83"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 84,
+    "generic": "Medicament 84",
+    "specialties": [
+      "Specialite84"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 85,
+    "generic": "Medicament 85",
+    "specialties": [
+      "Specialite85"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 86,
+    "generic": "Medicament 86",
+    "specialties": [
+      "Specialite86"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 87,
+    "generic": "Medicament 87",
+    "specialties": [
+      "Specialite87"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 88,
+    "generic": "Medicament 88",
+    "specialties": [
+      "Specialite88"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 89,
+    "generic": "Medicament 89",
+    "specialties": [
+      "Specialite89"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 90,
+    "generic": "Medicament 90",
+    "specialties": [
+      "Specialite90"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 91,
+    "generic": "Medicament 91",
+    "specialties": [
+      "Specialite91"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 92,
+    "generic": "Medicament 92",
+    "specialties": [
+      "Specialite92"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 93,
+    "generic": "Medicament 93",
+    "specialties": [
+      "Specialite93"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 94,
+    "generic": "Medicament 94",
+    "specialties": [
+      "Specialite94"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 95,
+    "generic": "Medicament 95",
+    "specialties": [
+      "Specialite95"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 96,
+    "generic": "Medicament 96",
+    "specialties": [
+      "Specialite96"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 97,
+    "generic": "Medicament 97",
+    "specialties": [
+      "Specialite97"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 98,
+    "generic": "Medicament 98",
+    "specialties": [
+      "Specialite98"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 99,
+    "generic": "Medicament 99",
+    "specialties": [
+      "Specialite99"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  },
+  {
+    "id": 100,
+    "generic": "Medicament 100",
+    "specialties": [
+      "Specialite100"
+    ],
+    "category": "Catégorie exemple",
+    "form": "Comprimé",
+    "secable": true,
+    "gelule_open": false,
+    "triturable": true,
+    "dissolution_notes": "Se dissout dans eau.",
+    "food_compatibility": "Eau, compote",
+    "geriatrics_notes": "OK en gériatrie."
+  }
+]
