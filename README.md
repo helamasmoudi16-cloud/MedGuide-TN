@@ -1,0 +1,1 @@
+Ce site web a été créé pour aider les pharmaciens, médecins et tout le personnel médical à optimiser l'administration des médicaments et fournir aux patients des informations précises sur le dosage total et les méthodes d'administration sécurisées.
